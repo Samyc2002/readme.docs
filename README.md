@@ -37,7 +37,7 @@ That's it. One URL, instant docs.
 
 **Active section highlighting** — As you scroll through the document, the sidebar highlights the current section using IntersectionObserver.
 
-**Relative URL resolution** — Images and links with relative paths are automatically resolved to their raw GitHub URLs, so everything renders correctly.
+**Relative URL resolution** — Images and links with relative paths are automatically resolved to their raw GitHub URLs, so everything renders correctly. Links to Markdown files in the same repository (relative paths or GitHub blob URLs) open in the same UI instead, with their own sidebar outline and directory-aware relative links.
 
 **Clean URL routing** — Uses `history.pushState` for clean paths like `/owner/repo` and `/owner/repo/docs/file.md` instead of hash-based routing.
 
